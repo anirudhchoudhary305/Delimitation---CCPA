@@ -1,0 +1,37 @@
+unit,type,seats,population,reference_seats,fixed_grant
+Andaman and Nicobar Islands,U,1,381000,2,2
+Andhra Pradesh,S,25,49577000,38,
+Arunachal Pradesh,S,2,1384000,3,3
+Assam,S,14,31206000,21,
+Bihar,S,40,104099000,60,
+Chandigarh,U,1,1055000,2,2
+Chhattisgarh,S,11,25545000,17,
+Dadra and Nagar Haveli and Daman and Diu,U,2,587000,3,3
+Delhi,U,7,16788000,11,11
+Goa,S,2,1459000,3,3
+Gujarat,S,26,60440000,39,
+Haryana,S,10,25351000,15,
+Himachal Pradesh,S,4,6865000,6,
+Jammu and Kashmir,U,5,12267000,8,8
+Jharkhand,S,14,32988000,21,
+Karnataka,S,28,61095000,42,
+Kerala,S,20,33406000,30,
+Ladakh,U,1,274000,2,2
+Lakshadweep,U,1,64000,2,2
+Madhya Pradesh,S,29,72627000,44,
+Maharashtra,S,48,112374000,72,
+Manipur,S,2,2856000,3,3
+Meghalaya,S,2,2967000,3,3
+Mizoram,S,1,1097000,2,2
+Nagaland,S,1,1979000,2,2
+Odisha,S,21,41974000,32,
+Puducherry,U,1,1248000,2,2
+Punjab,S,13,27743000,20,
+Rajasthan,S,25,68548000,38,
+Sikkim,S,1,611000,2,2
+Tamil Nadu,S,39,72147000,59,
+Telangana,S,17,35004000,26,
+Tripura,S,2,3674000,3,3
+Uttar Pradesh,S,80,199812000,120,
+Uttarakhand,S,5,10086000,8,
+West Bengal,S,42,91276000,63,
